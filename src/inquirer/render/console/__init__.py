@@ -181,8 +181,8 @@ class ConsoleRender:
 
     @property
     def width(self):
-        return self.terminal.width or 80
+        pass
 
     @property
     def height(self):
-        return self.terminal.width or 24
+        pass

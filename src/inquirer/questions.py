@@ -78,24 +78,23 @@ class Question:
 
     @property
     def ignore(self):
-        return bool(self._solve(self._ignore))
+        pass
 
     @property
     def message(self):
-        return self._solve(self._message)
+        pass
 
     @property
     def default(self):
-        return self.answers.get(self.name) or self._solve(self._default)
+        pass
 
     @property
     def choices_generator(self):
-        for choice in self._solve(self._choices):
-            yield (TaggedValue(*choice) if isinstance(choice, tuple) and len(choice) == 2 else choice)
+        pass
 
     @property
     def choices(self):
-        return list(self.choices_generator)
+        pass
 
     def validate(self, current):
         try:

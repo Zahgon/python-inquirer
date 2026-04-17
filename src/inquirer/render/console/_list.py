@@ -14,8 +14,7 @@ class List(BaseConsoleRender):
 
     @property
     def is_long(self):
-        choices = self.question.choices or []
-        return len(choices) >= MAX_OPTIONS_DISPLAYED_AT_ONCE
+        pass
 
     def get_hint(self):
         try:
@@ -94,7 +93,4 @@ class List(BaseConsoleRender):
             raise KeyboardInterrupt()
 
     def _current_index(self):
-        try:
-            return self.question.choices.index(self.question.default)
-        except ValueError:
-            return 0
+        pass
